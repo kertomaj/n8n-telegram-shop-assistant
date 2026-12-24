@@ -1,6 +1,6 @@
 # Telegram shop assistant
 
-[n8n portfolio](https://github.com/kertomaj) · Technical case study · 5 nodes
+[n8n portfolio](https://github.com/kertomaj) · 5 nodes
 
 Shoppers often ask a follow-up without repeating the product name. This Ukrainian-language assistant uses chat context to answer questions about a fictional embroidered clothing store.
 
